@@ -1,0 +1,24 @@
+{
+  "stock": [
+    {
+      "item_id": 1,
+      "name": "Margherita Pizza",
+      "quantity": 50
+    },
+    {
+      "item_id": 2,
+      "name": "Veg Burger",
+      "quantity": 30
+    },
+    {
+      "item_id": 3,
+      "name": "Paneer Tikka",
+      "quantity": 0
+    },
+    {
+      "item_id": 4,
+      "name": "Cold Coffee",
+      "quantity": 40
+    }
+  ]
+}
