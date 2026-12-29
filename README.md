@@ -25,4 +25,9 @@ create langChain folder
 uv add langchain
 uv add langchain-openai
 pip install -U langchain-groq
- uv add langchain-groq python-dotenv
+uv add langchain-groq python-dotenv
+
+
+Episode-5######################################################
+
+bindTools

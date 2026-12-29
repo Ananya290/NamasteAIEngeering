@@ -3,6 +3,9 @@ import dotenv
 from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
 
+from tools import menuTool, stockTool
+
+
 
 # Load environment variables from .env file 
 dotenv.load_dotenv()
@@ -20,6 +23,10 @@ llm = ChatGroq(
     # max_retries=2,
     # other params...
 )
+
+tools = [menuTool, stockTool]
+
+modelWithTools = llm.bind_tools(tools)
 
 
 # model = ChatOpenAI(

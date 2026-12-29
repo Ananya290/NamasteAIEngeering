@@ -6,7 +6,6 @@
       "name": "Margherita Pizza",
       "category": "Pizza",
       "price": 249,
-      "available": true,
       "description": "Classic pizza with cheese and tomato"
     },
     {
@@ -14,7 +13,6 @@
       "name": "Veg Burger",
       "category": "Burger",
       "price": 149,
-      "available": true,
       "description": "Burger with vegetable patty"
     },
     {
@@ -22,7 +20,6 @@
       "name": "Paneer Tikka",
       "category": "Starter",
       "price": 199,
-      "available": false,
       "description": "Grilled paneer with spices"
     },
     {
@@ -30,7 +27,6 @@
       "name": "Cold Coffee",
       "category": "Beverage",
       "price": 99,
-      "available": true,
       "description": "Chilled coffee with milk"
     }
   ]
